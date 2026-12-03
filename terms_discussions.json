@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "resourceId": "4e30cd3f-1d52-42ea-8c3e-a279e2a7e46e",
+    "comments": [
+      {
+        "id": "q4s57b3mr",
+        "parentId": null,
+        "author_uuid": "d062966e-ccbf-4039-9e71-f8b1b806f8f8",
+        "content": "@{4597b5e4-35c4-4c63-8033-e2818402f072} take a look",
+        "timestamp": "2026-12-03T14:27:00.085Z",
+        "mentionedUsers": [
+          "4597b5e4-35c4-4c63-8033-e2818402f072"
+        ],
+        "upvotes": [],
+        "downvotes": []
+      }
+    ]
+  }
+]
