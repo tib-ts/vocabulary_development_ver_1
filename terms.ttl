@@ -5,11 +5,3 @@
 @prefix ex: <https://example.com/ns#>.
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
 
-<https://example.com#49726f1f-8ad2-41ba-8f13-7a21d9cfda93> rdf:type rdfs:Resource;
-    dcterms:identifier "49726f1f-8ad2-41ba-8f13-7a21d9cfda93";
-    rdfs:label "Update";
-    dcterms:description "Make current; supply with recent information or technology.";
-    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/ncit/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FNCIT_C25710";
-    ex:status "draft";
-    dcterms:created "2026-12-07"^^xsd:date;
-    dcterms:modified "2026-12-07T13:29:30.544Z"^^xsd:dateTime.
