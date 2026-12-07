@@ -13,3 +13,11 @@
     ex:status "draft";
     dcterms:created "2026-11-11"^^xsd:date;
     dcterms:modified "2026-11-11T13:34:11.787Z"^^xsd:dateTime.
+<https://example.com#e3f78206-7a69-4c1c-9429-b166f8a03541> rdf:type rdfs:Resource;
+    dcterms:identifier "e3f78206-7a69-4c1c-9429-b166f8a03541";
+    rdfs:label "Make";
+    dcterms:description "Adds value to products through mixing, separating, forming, machining, and chemical processes";
+    rdfs:seeAlso "url:https://terminology.tib.eu/ts/ontologies/scor/terms?iri=http%3A%2F%2Fpurl.org%2Feis%2Fvocab%2Fscor%23Make";
+    ex:status "draft";
+    dcterms:created "2026-12-07"^^xsd:date;
+    dcterms:modified "2026-12-07T13:29:37.482Z"^^xsd:dateTime.
