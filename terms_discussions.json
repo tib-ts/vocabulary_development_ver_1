@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "resourceId": "c30ae33e-b402-4974-a232-2b3922e05caa",
+    "comments": [
+      {
+        "id": "nqil13mwm",
+        "parentId": null,
+        "author_uuid": "df8156cc-cbf8-47ee-befc-216bccc7e544",
+        "content": "The definition is very generic. Could we add some information about what can or cannot be a step? To make it more concrete, I would say that a Processing Step is recorded/distinguished when it is relevant for provenance, reproducibility, or data generation. How about the following definition: \"_A Processing Step in a research workflow (such as sample preparation, measurement, simulation, or data processing) distinguished as its own step when relevant for provenance, reproducibility, or data generation, rather than purely administrative tasks or internal configuration details_\"",
+        "timestamp": "2026-12-17T12:47:16.397Z",
+        "upvotes": [],
+        "downvotes": []
+      }
+    ]
+  },
+  {
+    "resourceId": "4ea36457-0f8d-4633-8270-0a7e4a1869d8",
+    "comments": [
+      {
+        "id": "undf2972h",
+        "parentId": null,
+        "author_uuid": "df8156cc-cbf8-47ee-befc-216bccc7e544",
+        "content": "“Abstract description of a **method**…” – the term explains itself in the first part of the sentence. What about for example, “principle,” “procedure,” or “approach.” instead?",
+        "timestamp": "2026-12-17T12:51:13.702Z",
+        "upvotes": [],
+        "downvotes": []
+      }
+    ]
+  }
+]
