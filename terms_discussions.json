@@ -40,5 +40,19 @@
         "downvotes": []
       }
     ]
+  },
+  {
+    "resourceId": "18d48f22-2ace-404d-89c0-9cfd0bd07b8c",
+    "comments": [
+      {
+        "id": "s2293ljm7",
+        "parentId": null,
+        "author_uuid": "df8156cc-cbf8-47ee-befc-216bccc7e544",
+        "content": "I would have useed Configuration in relation Methods. Is this usefull or can Method be reoved from the definition?",
+        "timestamp": "2026-12-17T13:01:36.111Z",
+        "upvotes": [],
+        "downvotes": []
+      }
+    ]
   }
 ]
