@@ -26,5 +26,19 @@
         "downvotes": []
       }
     ]
+  },
+  {
+    "resourceId": "1bdf22c2-7264-410b-8186-445bd1da28ec",
+    "comments": [
+      {
+        "id": "bm3vmgwjz",
+        "parentId": null,
+        "author_uuid": "df8156cc-cbf8-47ee-befc-216bccc7e544",
+        "content": "\"Object\" is very genery. What about: Ressource or equipment? How about the following definition: _A resource (such as a device, instrument, or software) that helps an agent perform a processing step_",
+        "timestamp": "2026-12-17T12:58:45.321Z",
+        "upvotes": [],
+        "downvotes": []
+      }
+    ]
   }
 ]
